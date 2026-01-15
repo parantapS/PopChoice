@@ -138,3 +138,7 @@ Required environment variables (should be in `.env` file):
 ## Future Enhancements
 
 - **Create Dedicated Content Table in Supabase**: Implement a new table schema to store structured movie data from `content.js` with proper relationships and indexing. This will provide a more reliable and scalable schema for embeddings, allowing better data organization, improved query performance, and the ability to link embeddings directly to structured movie metadata rather than relying solely on text-based descriptions.
+
+- **Include nginx as a Reverse Proxy**: Set up nginx as a reverse proxy to improve performance, security, and load balancing. This will allow for better request routing, caching of static assets, SSL/TLS termination, and improved handling of concurrent connections in production environments.
+
+
