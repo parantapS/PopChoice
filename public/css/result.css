@@ -1,0 +1,98 @@
+/* =====================
+   Reset & Base
+===================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: radial-gradient(circle at top, #0b1d4d, #050b2e);
+  color: #ffffff;
+}
+
+/* =====================
+   Layout
+===================== */
+
+.container {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 32px 20px 40px;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* =====================
+   Logo
+===================== */
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 80px;
+}
+
+.logo h1 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+/* =====================
+   Movie Result
+===================== */
+
+.movie-result {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.movie-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.movie-description {
+  font-size: 18px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* =====================
+   CTA Button
+===================== */
+
+.cta-btn {
+  margin-top: 40px;
+  width: 100%;
+  padding: 18px;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+
+  color: #032b1d;
+  background-color: #4fe38d;
+  border-radius: 14px;
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(79, 227, 141, 0.4);
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PopChoice – Result</title>
+  <link rel="stylesheet" href="/css/result.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="/images/popcorn.png" alt="PopChoice Logo" />
+      <h1>PopChoice</h1>
+    </div>
+
+    <!-- Movie Result -->
+    <section class="movie-result">
+      <% if (movies && movies.length) { %>
+        <% movies.forEach(movie => { %>
+
+        <div class="movie-card">
+            <h2 class="movie-title"><%= movie.title %></h2>
+            <p class="movie-description"><%= movie.description %></p>
+        </div>
+
+        <% }) %>
+    <% } else { %>
+        <p>No movie results found.</p>
+    <% } %>
+    </section>
+
+    <!-- CTA -->
+    <a href="/" class="cta-btn">
+      Go Again
+    </a>
+
+  </main>
+
+</body>
+</html>

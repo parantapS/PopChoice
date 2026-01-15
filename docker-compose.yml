@@ -1,0 +1,18 @@
+# Docker Compose configuration file
+# most stable recent version
+version: '3.8'
+services:
+  app:
+    image: popchoice-dev-image
+    container_name: popchoice-dev-container
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    env_file:
+      - .env
+    tty: true
+    
+

@@ -1,0 +1,115 @@
+/* =====================
+   Reset & Base
+===================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0b1d4d, #050b2e);
+  color: #ffffff;
+}
+
+/* =====================
+   Layout
+===================== */
+
+.container {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 32px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =====================
+   Logo
+===================== */
+
+.logo {
+  gap: 8px;
+}
+
+.logo img {
+  width: 110px;
+  height: auto;
+}
+
+.logo h1 {
+  font-size: 36px;
+  font-weight: 700;
+}
+
+
+/* =====================
+   Form
+===================== */
+
+.question-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.question-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.question-block label {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* =====================
+   Inputs
+===================== */
+
+textarea {
+  width: 100%;
+  min-height: 90px;
+  resize: none;
+  padding: 16px;
+  border-radius: 14px;
+  border: none;
+  background-color: #3c4a73;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+textarea::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* =====================
+   CTA Button
+===================== */
+
+.cta-btn {
+  margin-top: 16px;
+  width: 100%;
+  padding: 18px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #032b1d;
+  background-color: #4fe38d;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(79, 227, 141, 0.4);
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PopChoice</title>
+  <link rel="stylesheet" href="/css/question.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="/images/popcorn.png" alt="PopChoice Logo" />
+      <h1>PopChoice</h1>
+    </div>
+
+    <!-- Form -->
+    <form method="POST" action="/question" class="question-form">
+
+      <div class="question-block">
+        <label>What's your favorite movie and why?</label>
+        <textarea
+          name="favoriteMovie"
+          placeholder="The Shawshank Redemption because it taught me to never give up hope..."
+          required
+        ></textarea>
+      </div>
+
+      <div class="question-block">
+        <label>Are you in the mood for something new or a classic?</label>
+        <textarea
+          name="eraPreference"
+          placeholder="I want to watch movies that were released after 1990"
+          required
+        ></textarea>
+      </div>
+
+      <div class="question-block">
+        <label>Do you wanna have fun or do you want something serious?</label>
+        <textarea
+          name="tonePreference"
+          placeholder="I want to watch something stupid and fun"
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="cta-btn">
+        Let's Go
+      </button>
+
+    </form>
+
+  </main>
+
+</body>
+</html>
